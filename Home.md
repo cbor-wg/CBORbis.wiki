@@ -1,0 +1,1 @@
+Gather CBOR design patterns here
