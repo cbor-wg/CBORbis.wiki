@@ -17,24 +17,25 @@ E = Encode
 | Indefinite length array/map |          | D         |           |       | D           |
 | Indefinite length string    |          | D         |           |       | D[1]        |
 | Canonical CBOR              |          | DE        |           |       | D           |
-| Tag 0                       |          | D         |           |       | DE[2]       |
-| Tag 1                       |          | DE        |           |       |             |
-| Tag 2                       |          | DE        |           |       |             |
-| Tag 3                       |          | DE        |           |       |             |
+| Tag 0                       |          | D         |           |       | DE          |
+| Tag 1                       |          | DE        |           |       | DE          |
+| Tag 2                       |          | DE        |           |       | DE          |
+| Tag 3                       |          | DE        |           |       | DE          |
 | Tag 4                       |          | DE        |           |       |             |
-| Tag 5                       |          | D         |           |       |             |
+| Tag 5                       |          | D         |           |       | DE          |
 | Tag 21                      |          |           |           |       |             |
 | Tag 22                      |          |           |           |       |             |
 | Tag 23                      |          |           |           |       |             |
 | Tag 24                      |          |           |           |       |             |
-| Tag 32                      |          | DE        |           |       |             |
+| Tag 32                      |          | DE        |           |       | DE          |
 | Tag 33                      |          |           |           |       |             |
 | Tag 34                      |          |           |           |       |             |
-| Tag 35                      |          | DE        |           |       |             |
+| Tag 35                      |          | DE        |           |       | DE          |
 | Tag 36                      |          |           |           |       |             |
 | Tag 55799                   |          |           |           |       |             |
 
 
 [1]: There appears to be code to implement this, but I have not figured out how to make it run.
-[2]: Difference of opinion w/ Joe - I ended up with 0("2017-07-14T02:40:00Z") as the encoded string - note no partial seconds.
+
+
 
