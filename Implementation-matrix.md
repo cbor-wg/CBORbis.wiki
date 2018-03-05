@@ -21,7 +21,7 @@ E = Encode
 | Tag 1                       |          | DE        |           |       | DE          |
 | Tag 2                       |          | DE        |           |       | DE          |
 | Tag 3                       |          | DE        |           |       | DE          |
-| Tag 4                       |          | DE        |           |       |             |
+| Tag 4                       |          | DE        |           |       | DE          |
 | Tag 5                       |          | D         |           |       | DE          |
 | Tag 21                      |          |           |           |       |             |
 | Tag 22                      |          |           |           |       |             |
